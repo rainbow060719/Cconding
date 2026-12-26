@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cconding provides website development, software development, and website maintenance services for individuals and businesses.">
+  <title>Cconding | Web Development & Software Services</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: Arial, Helvetica, sans-serif; color: #243047; background: #f7f9fc; line-height: 1.7; }
+    header { background: #101c32; color: white; padding: 20px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .logo { font-size: 25px; font-weight: bold; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; }
+    nav a { color: white; text-decoration: none; font-size: 14px; }
+    .hero { background: #172b49; color: white; padding: 95px 8%; text-align: center; }
+    .hero h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.2; margin-bottom: 22px; }
+    .hero p { max-width: 720px; margin: auto; color: #d4deeb; font-size: 17px; }
+    .button { display: inline-block; margin-top: 28px; padding: 13px 25px; background: #3b82f6; color: white; border-radius: 6px; text-decoration: none; font-weight: bold; }
+    section { padding: 65px 8%; max-width: 1200px; margin: auto; }
+    h2 { font-size: 30px; margin-bottom: 18px; color: #152743; }
+    .intro { color: #5d6b80; max-width: 780px; }
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; margin-top: 30px; }
+    .service-card { background: white; padding: 28px; border-radius: 10px; border: 1px solid #e5eaf1; }
+    .service-card h3 { margin-bottom: 12px; color: #1d3557; }
+    .service-card p { color: #64748b; font-size: 15px; }
+    .pricing { background: #edf3fa; border-radius: 10px; padding: 30px; margin-top: 25px; }
+    .steps { margin-top: 20px; padding-left: 22px; }
+    .steps li { margin-bottom: 12px; }
+    .contact { background: #172b49; color: white; text-align: center; border-radius: 12px; padding: 45px 25px; }
+    .contact h2 { color: white; }
+    .contact p { color: #d4deeb; }
+    .contact a.email { color: #93c5fd; overflow-wrap: anywhere; }
+    footer { background: #101c32; color: #b9c5d5; text-align: center; padding: 25px; font-size: 13px; }
+    footer a { color: #b9d5ff; }
+    @media (max-width: 600px) { header { padding: 18px 6%; } .hero { padding: 70px 6%; } section { padding: 48px 6%; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="logo">Cconding</div>
+  <nav aria-label="Main navigation">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <div class="hero">
+    <h1>Web Development &amp; Software Solutions</h1>
+    <p>Cconding provides website development, software development, and website maintenance services for individuals and businesses. We focus on practical solutions based on each client's project requirements.</p>
+    <a class="button" href="#contact">Contact Us</a>
+  </div>
+  <section id="about">
+    <h2>About Cconding</h2>
+    <p class="intro">Cconding is an independent technology service provider focused on web and software development. We help clients turn their technical requirements into practical digital solutions. Each project is discussed individually to understand its scope, objectives, and delivery requirements.</p>
+  </section>
+  <section id="services">
+    <h2>Our Services</h2>
+    <p class="intro">We provide technology services based on individual project requirements.</p>
+    <div class="services">
+      <article class="service-card"><h3>Website Development</h3><p>Development of business websites, personal websites, landing pages, and responsive web pages. Project scope and functionality are discussed before work begins.</p></article>
+      <article class="service-card"><h3>Software Development</h3><p>Custom software development and programming services based on specific client requirements. Technical specifications are agreed upon for each project.</p></article>
+      <article class="service-card"><h3>Website Maintenance</h3><p>Website updates, bug fixing, troubleshooting, content updates, and ongoing technical maintenance according to the agreed scope.</p></article>
+    </div>
+  </section>
+  <section id="pricing">
+    <h2>Pricing &amp; Project Quotes</h2>
+    <p class="intro">Cconding uses project-based pricing. Each project is quoted individually according to its complexity, technical requirements, estimated workload, and delivery scope.</p>
+    <div class="pricing"><h3>Request a Project Quote</h3><p>Please contact us with a description of your project, expected features, and preferred timeline. We will review the requirements and discuss the proposed scope and pricing before any work begins.</p></div>
+  </section>
+  <section id="process">
+    <h2>How We Work</h2>
+    <ol class="steps">
+      <li><strong>Initial Inquiry</strong><br>The client contacts us and describes the project requirements.</li>
+      <li><strong>Requirement Review</strong><br>We discuss the project scope, technical needs, and expectations.</li>
+      <li><strong>Project Quotation</strong><br>A project-specific quotation is provided for review and agreement.</li>
+      <li><strong>Development</strong><br>Work begins after the project scope, pricing, and terms are agreed upon.</li>
+      <li><strong>Delivery</strong><br>Completed work is delivered according to the agreed project requirements.</li>
+    </ol>
+  </section>
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact Cconding</h2>
+      <p>Have a website or software project in mind? Contact us to discuss your requirements and request a quote.</p>
+      <p style="margin-top:20px;">Email: <a class="email" href="mailto:3334109282@qq.com">3334109282@qq.com</a></p>
+      <a class="button" href="mailto:3334109282@qq.com?subject=Project%20Inquiry">Send an Email</a>
+    </div>
+  </section>
+</main>
+<footer>
+  <p>&copy; 2026 Cconding. All rights reserved.</p>
+  <p>Independent Web &amp; Software Development Services</p>
+  <p>Contact: <a href="mailto:3334109282@qq.com">3334109282@qq.com</a></p>
+</footer>
+</body>
+</html>
